@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html><head>
+<title>Selenium Test Report</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+h1 { color: #333; }
+table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+th { background-color: #4CAF50; color: white; }
+tr:nth-child(even) { background-color: #f2f2f2; }
+.pass { color: green; font-weight: bold; }
+.fail { color: red; font-weight: bold; }
+</style>
+</head><body>
+<h1>Selenium Test Automation Report</h1>
+<p>Generated: 2025-11-12 22:54:58</p>
+<table>
+<tr><th>Test Scenario Name</th><th>Expected</th><th>Actual</th><th>Pass/Fail</th></tr>
+<tr>
+<td>Scenario1_DownloadTranscript</td>
+<td>Transcript page displayed and PDF downloaded successfully</td>
+<td>Transcript displayed and PDF saved successfully at: C:\Users\hubli\OneDrive\Desktop\selenium-framework\downloads\Scenario1_DownloadTranscript_Transcript_20251112_224812.pdf</td>
+<td class='pass'>PASS</td>
+</tr>
+<tr>
+<td>Scenario2_AddCanvasEvents</td>
+<td>Two events created successfully in Canvas calendar</td>
+<td>Two events created successfully</td>
+<td class='pass'>PASS</td>
+</tr>
+<tr>
+<td>Scenario3_LibraryReservation</td>
+<td>Library room reservation page displayed with filters applied</td>
+<td>Library reservation page displayed with filters applied successfully</td>
+<td class='pass'>PASS</td>
+</tr>
+<tr>
+<td>Scenario4_DownloadDataset</td>
+<td>Dataset download should fail</td>
+<td>Dataset download failed: Expected condition failed: waiting for element to be clickable: By.xpath: (//a[contains(@href, '/NONEXISTENT_datasets/') or contains(@class, 'WRONG_dataset_class')])[1] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\hubli\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55870}, goog:processID: 27920, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55870/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3d512780fca13d80f93845201f858700</td>
+<td class='fail'>FAIL</td>
+</tr>
+<tr>
+<td>Scenario5_AcademicCalendar</td>
+<td>Calendar checkbox unchecked and Add to Calendar button displayed</td>
+<td>Calendar checkbox unchecked and Add to Calendar button verified</td>
+<td class='pass'>PASS</td>
+</tr>
+</table>
+</body></html>

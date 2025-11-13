@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium Assignment Test Suite" parallel="false">
+
+    <test name="NEU Automation Tests" preserve-order="true">
+        <classes>
+<!--        Priority 1: Scenario 1-->
+            <class name="tests.TranscriptTest">
+                <methods>
+                    <include name="testDownloadTranscript" />
+                </methods>
+            </class>
+
+<!--             Priority 2: Scenario 2-->
+            <class name="tests.CanvasEventTest">
+                <methods>
+                    <include name="testAddCanvasEvents" />
+                </methods>
+            </class>
+
+<!--             Priority 3: Scenario 3-->
+            <class name="tests.LibraryReservationTest">
+                <methods>
+                    <include name="testReserveLibraryRoom" />
+                </methods>
+            </class>
+
+<!--&lt;!&ndash;             Priority 4: Scenario 4 (Negative Test)&ndash;&gt;-->
+            <class name="tests.DatasetDownloadTest">
+                <methods>
+                    <include name="testDownloadDataset" />
+                </methods>
+            </class>
+
+<!--&lt;!&ndash;             Priority 5: Scenario 5&ndash;&gt;-->
+            <class name="tests.AcademicCalendarTest">
+                <methods>
+                    <include name="testUpdateAcademicCalendar" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
